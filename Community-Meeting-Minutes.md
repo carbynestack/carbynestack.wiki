@@ -18,7 +18,7 @@
 
 ### Tuple Streaming ([@sbckr](https://github.com/sbckr) and [@kindlich](https://github.com/kindlich))
 
-- TBD
+- First indications that new implementation works with the upcoming tuple streaming
 
 ### Klyshko ([@strieflin](https://github.com/strieflin))
 
