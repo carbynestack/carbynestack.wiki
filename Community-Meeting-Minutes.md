@@ -6,6 +6,13 @@
 - Bosch Research made it into the 2nd round of [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/)
 - Carbyne Stack to be presented at Bosch Research to larger internal audience on 31/05/22
 
+## Issues
+
+### pre-commit
+
+- PRs often seemingly without having invoked `pre-commit`
+- Any problems with it?
+
 ## Changelog
 
 ### New tuple reservation handling code ([@sbckr](https://github.com/sbckr))
