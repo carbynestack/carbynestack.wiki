@@ -22,6 +22,10 @@
 
 ## WIP
 
+### Ephemeral on tagged objects ([@grafjo](https://github.com/grafjo))
+
+- Discussion of general approach
+
 ### Support for new MP-SPDZ version ([@grafjo](https://github.com/grafjo))
 
 - CLI update pending
