@@ -8,7 +8,10 @@
 
 ## Changelog
 
-- New reservation handling code (please test, feedback welcome)
+### New tuple reservation handling code ([@sbckr](https://github.com/sbckr))
+
+- First indications that new implementation works with the upcoming tuple streaming
+- Please test, feedback welcome.
 
 ## WIP
 
@@ -18,7 +21,18 @@
 
 ### Tuple Streaming ([@sbckr](https://github.com/sbckr) and [@kindlich](https://github.com/kindlich))
 
-- First indications that new implementation works with the upcoming tuple streaming
+- Tuple type support
+  - Status quo: Castor GFp (arithmetic circuits) and GF2N (binary circuits), Amphora GFp only, Ephemeral all (but baked-in tuples)
+  - Support should be consistent across services eventually
+  - Optimized `edabits` to speedup non-linear operations (e.g. comparisons)
+
+    > MP-SPDZ allows to mix computation between arithmetic and binary secret sharing in the same security model. In the compiler, this is used to switch from arithmetic to binary computation for certain non-linear functions such as comparison, bit decomposition, truncation, and modulo power of two, which are use for fixed- and floating-point operations. There are several ways of achieving this as described below.
+
+    To use that feature `-Y` must be used when compiling programs. Execution requires `edaBits` (random n-bit arithmetic numbers with their binary bit decomposition, all secret shared). For each `n` there is a `edaBit` dedicated tuple type. 
+  - **Proposal**
+    - Do not support mixed circuits (i.e., `edabits`) yet. 
+    - Add GF2N support to Amphora in the future
+    - Use e.g. aes.mpc (that does not require inputs) from MP-SPDZ to test ephemeral for now
 
 ### Klyshko ([@strieflin](https://github.com/strieflin))
 
