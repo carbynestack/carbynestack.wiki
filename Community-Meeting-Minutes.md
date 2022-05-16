@@ -12,6 +12,8 @@
 
 - PRs often seemingly without having invoked `pre-commit`
 - Any problems with it?
+  - Switching Java versions is annoying (migrating to Java 11/17 should have priority)
+- Codacy and pre-commit use different linters with different styles (remark seems to be working properly, do a pilot)
 
 ## Changelog
 
@@ -25,10 +27,11 @@
 ### Ephemeral on tagged objects ([@grafjo](https://github.com/grafjo))
 
 - Discussion of general approach
+- Inconsistencies can occur currently as there is no consensus mechanism implemented that ensures that Ephemeral at all VCPs selects the same objects as inputs. This is an accepted defect and will be documented in the README.
 
 ### Support for new MP-SPDZ version ([@grafjo](https://github.com/grafjo))
 
-- CLI update pending
+- CLI update pending, [@sbckr](https://github.com/sbckr) will have a look into it
 
 ### Tuple Streaming ([@sbckr](https://github.com/sbckr) and [@kindlich](https://github.com/kindlich))
 
@@ -45,7 +48,8 @@
     To use that feature `-Y` must be used when compiling programs. Execution requires `edaBits` (random n-bit arithmetic numbers with their binary bit decomposition, all secret shared). For each `n` there is a `edaBit` dedicated tuple type. 
   - **Proposal**
     - Do not support mixed circuits (i.e., `edabits`) yet.
-    - Add GF2N support to Amphora in the future.
+    - Add GF2N support to Amphora in the future but not now.
+    - Ephemeral will implement streaming for both GFp and GF2N.
     - Use e.g. `aes.mpc` (that does not require inputs) from MP-SPDZ to test ephemeral for now.
 
 ### Klyshko ([@strieflin](https://github.com/strieflin))
