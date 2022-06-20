@@ -9,7 +9,8 @@
 
 ### Klyshko ([@strieflin](https://github.com/strieflin))
 
-- Basic Klyshko implementation has been pushed; feedback welcome
+- Basic Klyshko implementation has been pushed using compliant base images; feedback welcome
+- Next steps: tests (including E2E)
 
 ### Tuple Streaming ([@sbckr](https://github.com/sbckr) and [@kindlich](https://github.com/kindlich))
 
