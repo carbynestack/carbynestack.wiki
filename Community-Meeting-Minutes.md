@@ -11,6 +11,18 @@
 
 - Basic Klyshko implementation has been pushed; feedback welcome
 
+### Tuple Streaming ([@sbckr](https://github.com/sbckr) and [@kindlich](https://github.com/kindlich))
+
+- Tuple streaming functionality implemented but to be tested
+  - Supports all types of Tuples provided by Castor
+  - Holds a specified number of tuples (default: 1000) and automatically refills them after consumption
+  - Unconsumed tuples are discarded for the time being
+
+- TODO
+  - Provide MAC key (write to file)
+  - Integration tests (manual)
+  - Improve test coverage where appropriate
+
 # 16/05/2022
 
 ## General
