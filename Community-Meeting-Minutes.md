@@ -1,3 +1,16 @@
+# 20/06/2022
+
+## General
+
+- Carbyne Stack has been presented at [TPMPC](https://www.multipartycomputation.com/tpmpc-2022) with > 150 attendees (single track) with positive feedback from mostly academic audience
+- Upcoming presentations at [OSS-NA](https://sched.co/11NhT) on 23/06/22 and Boston University on 21/06/22
+
+## WIP
+
+### Klyshko
+
+- Basic Klyshko implementation has been pushed; feedback welcome
+
 # 16/05/2022
 
 ## General
