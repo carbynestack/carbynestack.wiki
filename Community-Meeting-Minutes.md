@@ -22,6 +22,7 @@
   - Provide MAC key (write to file)
   - Integration tests (manual)
   - Improve test coverage where appropriate
+  - Update guides and documentation
 
 # 16/05/2022
 
