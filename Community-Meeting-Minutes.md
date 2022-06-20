@@ -7,7 +7,7 @@
 
 ## WIP
 
-### Klyshko
+### Klyshko ([@strieflin](https://github.com/strieflin))
 
 - Basic Klyshko implementation has been pushed; feedback welcome
 
