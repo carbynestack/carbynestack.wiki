@@ -5,6 +5,11 @@
 - Carbyne Stack has been presented at [TPMPC](https://www.multipartycomputation.com/tpmpc-2022) with > 150 attendees (single track) with positive feedback from mostly academic audience
 - Upcoming presentations at [OSS-NA](https://sched.co/11NhT) on 23/06/22 and Boston University on 21/06/22
 
+## Issues
+
+- There are lot of mostly done but pending issues that should be finalized / closed ASAP to shorten issue turnaround time
+- Status of work on automated closing of stale issues?
+
 ## WIP
 
 ### Klyshko ([@strieflin](https://github.com/strieflin))
