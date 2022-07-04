@@ -15,6 +15,8 @@
 
 ### Tuple Streaming ([@sbckr](https://github.com/sbckr))
 
+- Nothing new, currently investigating technical issues
+
 ### Stale issue handling ([@jaredweinfurtner](https://github.com/jaredweinfurtner))
 
 - PR landed in org repo (https://github.com/carbynestack/.github/pull/1)
