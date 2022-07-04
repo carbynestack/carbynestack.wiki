@@ -1,3 +1,25 @@
+# 04/07/2022
+
+## General
+
+- Presentations at [OSS-NA](https://sched.co/11NhT) on 23/06/22 and Boston University on 21/06/22 took place
+- PR for open HRI position still not submitted?
+- Will start preparation of _CarbyneStackCon_ (planned to take place end of late Q3 / early Q4)
+
+## WIP
+
+### Klyshko ([@strieflin](https://github.com/strieflin))
+
+- Implementation of tests has been started (currently ~ 10% coverage), will focus on this now
+- Most review comments from @kindlich have been addressed
+
+### Tuple Streaming ([@sbckr](https://github.com/sbckr))
+
+### Stale issue handling ([@jaredweinfurtner](https://github.com/jaredweinfurtner))
+
+- PR landed in org repo (https://github.com/carbynestack/.github/pull/1)
+- Still clarifying procedural aspects (e.g., How to deal with roadmap issues? How to reactivate stale issues?)
+
 # 20/06/2022
 
 ## General
