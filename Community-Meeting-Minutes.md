@@ -1,3 +1,32 @@
+# 18/07/2022
+
+## General
+
+- Planning for the conference advances. Public announcement planned for 25.
+- Status HRI job posting?
+
+## WIP
+
+### Castor
+General tuple streaming functionality available
+- Tested with gfp / gf2n consuming tuples
+- Only those tuples are fetched that are actually requested by the computation
+(MP-SPDZ does connect to those pipes only it wants to fetch tuples from)
+- Gfp and gf2n protocol MAC keys can be provided via configuration and are written to respective files
+- Several configuration parameters added
+- Supports programs compiled to use multiple threads
+  - Number of threads extracted from program's schedule
+- Minor issue in castor discovered 
+  - query parameter `tupletype` for `GET` `/tuples` endpoint not camel case
+    - Returns 400 if provided as camel case without further error details
+  - Gf2n tuples can have different storage size depending on `USE_GF2N_LONG` being set to `1` or `0` when compiling _MP-SPDZ_. While ephemeral can support _gf2n_ of different storage size when properly configured, castor does support short _gf2n_ tuples only as size of 8 is hardcoded.
+
+ToDo:
+- Findings from initial code review addressed, others to follow
+- Improve test coverage
+- Address Codacy findings
+- Further test functionality and provide more details test settings (results and programs used)
+
 # 04/07/2022
 
 ## General
