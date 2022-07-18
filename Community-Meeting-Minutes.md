@@ -3,7 +3,8 @@
 ## General
 
 - Planning for the conference advances. Public announcement planned for 25.
-- Status HRI job posting?
+- HRI job posting is online - have a look for everyone interested:
+  https://www.honda-ri.de/wp-content/uploads/2022/07/SE_July22_V3.pdf
 
 ## WIP
 
