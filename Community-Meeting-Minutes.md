@@ -2,7 +2,7 @@
 
 ## General
 
-- Planning for the conference advances. Public announcement planned for 25. October.
+- Planning for the conference advances. Public announcement planned for July 25th.
 - HRI job posting is online - have a look for everyone interested:
   https://www.honda-ri.de/wp-content/uploads/2022/07/SE_July22_V3.pdf
 
