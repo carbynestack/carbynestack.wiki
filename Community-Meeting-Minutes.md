@@ -7,7 +7,7 @@
 
 ## WIP
 
-### Castor
+### Tuple Streaming ([@sbckr](https://github.com/sbckr))
 General tuple streaming functionality available
 - Tested with gfp / gf2n consuming tuples
 - Only those tuples are fetched that are actually requested by the computation
