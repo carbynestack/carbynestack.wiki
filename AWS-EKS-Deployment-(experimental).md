@@ -770,3 +770,12 @@ time-consuming process, we provide pre-generated material.
     ```
 
 You now have a fully functional Carbyne Stack Virtual Cloud at your hands and can run first examples e.g. by following the [Carbyne Stack tutorial](https://carbynestack.io/getting-started/millionaires/) on solving the _Millionaires Problem_.
+
+# Teardown 
+
+In order to delete both AWS EKS clusters, run the commands as follows:
+
+```bash
+eksctl delete cluster cs-apollo
+eksctl delete cluster cs-starbuck
+```
