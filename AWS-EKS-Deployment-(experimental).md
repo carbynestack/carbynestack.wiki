@@ -1,3 +1,5 @@
+This page provides an **experimental** and **not further supported** how-to for deploying a _Carbyne Stack Virtual Cloud_ using AWS EKS clsuters.
+
 # Setting up CarbyneStack on AWS
 
 This guide describes how to install the prerequisite software components and how to install CarbyneStack on two AWS EKS clusters.
