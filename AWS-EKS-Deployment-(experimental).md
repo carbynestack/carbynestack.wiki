@@ -106,7 +106,8 @@ Alternatively, you can install the AWS CLI by following the instructions below.
                     "eks:*",
                     "cloudformation:*",
                     "ec2:*",
-                    "iam:*"
+                    "iam:*",
+                    "elasticloadbalancing:DescribeLoadBalancers"
                 ],
                 "Resource": "*"
             }
