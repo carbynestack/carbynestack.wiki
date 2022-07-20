@@ -1,1 +1,0 @@
-This section provides further, mostly **experimental** and **unsupported**, how-to instructions for deploying a _Carbyne Stack Virtual Cloud_.
