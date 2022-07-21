@@ -156,13 +156,13 @@ Alternatively, you can install Helm by following the instructions below.
 1. Download the Helm package manager.
 
     ```shell
-    wget https://get.helm.sh/helm-v$helm_ver-linux-amd64.tar.gz
+    wget https://get.helm.sh/helm-v${HELM_VERSION}-linux-amd64.tar.gz
     ```
 
 2. Unpack the downloaded compressed file.
 
     ```shell
-    tar -zxvf helm-v$helm_ver-linux-amd64.tar.gz
+    tar -zxvf helm-v${HELM_VERSION}-linux-amd64.tar.gz
     ```
 
 3. Move the unpacked content (the `helm` file) to `PATH`.
@@ -185,7 +185,7 @@ Alternatively, you can install Helmfile by following the instructions below.
 1. Download the Helmfile package.
 
     ```shell
-    wget https://github.com/roboll/helmfile/releases/download/v$helmfile_ver/helmfile_linux_amd64
+    wget https://github.com/roboll/helmfile/releases/download/v${HELMFILE_VERSION}/helmfile_linux_amd64
     ```
 
 2. Give execution permission to Helmfile.
@@ -214,7 +214,7 @@ Alternatively, you can install Helm Diff by following the instructions below.
 1. Download Helm Diff plugin compressed file.
 
     ```shell
-    wget https://github.com/databus23/helm-diff/releases/download/v$helmdiff_ver/helm-diff-linux.tgz
+    wget https://github.com/databus23/helm-diff/releases/download/v${HELMDIFF_VERSION}/helm-diff-linux.tgz
     ```
 
 2. Unpack the compressed file.
