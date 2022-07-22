@@ -669,7 +669,7 @@ This section describes how to set up a Carbyne Stack Virtual Cloud (VC) consisti
       "noSslValidation" : true,
       "trustedCertificates" : [ ],
       "providers" : [ {
-        "amphoraServiceUrl" : "http://{$CS_APOLLO_PUBLIC_IP}.sslip.io/amphora",
+        "amphoraServiceUrl" : "http://${CS_APOLLO_PUBLIC_IP}.sslip.io/amphora",
         "castorServiceUrl" : "http://${CS_APOLLO_PUBLIC_IP}.sslip.io/castor",
         "ephemeralServiceUrl" : "http://${CS_APOLLO_PUBLIC_IP}.sslip.io/",
         "id" : 1,
