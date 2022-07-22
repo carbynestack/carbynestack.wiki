@@ -616,8 +616,8 @@ This section describes how to set up a Carbyne Stack Virtual Cloud (VC) consisti
     ```shell
     export FRONTEND_URL=${CS_APOLLO_PUBLIC_IP}.sslip.io
     export IS_MASTER=true
-    export AMPHORA_VC_PARTNER_URI=http://{$CS_STARBUCK_PUBLIC_IP}.sslip.io/amphora
-    export CASTOR_SLAVE_URI=http://{$CS_STARBUCK_PUBLIC_IP}.sslip.io/castor
+    export AMPHORA_VC_PARTNER_URI=http://${CS_STARBUCK_PUBLIC_IP}.sslip.io/amphora
+    export CASTOR_SLAVE_URI=http://${CS_STARBUCK_PUBLIC_IP}.sslip.io/castor
     kubectl config use-context ${CS_APOLLO_KUBE_CONTEXT}
     helmfile apply
     ```
