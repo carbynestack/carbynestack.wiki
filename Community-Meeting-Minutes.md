@@ -17,7 +17,7 @@
 ## Outlook
 
 - Boston University gift from Bosch has been approved, currently finalizing donation process
-- Goal for 2022 is fully functional MVP including
+- Goal for 2022 is fully and secure MVP including
   - Tuple Streaming
   - Secure offline phase
   - Authentication and authorization
