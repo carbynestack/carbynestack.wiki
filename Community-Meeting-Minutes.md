@@ -14,6 +14,15 @@
 - Implementation of tests progressing (currently ~ 80% coverage)
 - Next steps are additional tests, better documentation, GHA-based build, addition to CS deployment and revision of tutorials
 
+## Outlook
+
+- Boston University gift from Bosch has been approved, currently finalizing donation process
+- Goal for 2022 is fully functional MVP including
+  - Tuple Streaming
+  - Secure offline phase
+  - Authentication and authorization
+  - Scalability testing
+
 # 18/07/2022
 
 ## General
