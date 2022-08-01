@@ -1,3 +1,19 @@
+# 01/08/2022
+
+## General
+
+- CSC22
+  - Registrations coming in 15 so far, many known attendees not yet registered
+  - 1st program draft to be online soon
+  - LinkedIn update with final program planned for early September
+
+## WIP
+
+### Klyshko ([@strieflin](https://github.com/strieflin))
+
+- Implementation of tests progressing (currently ~ 80% coverage)
+- Next steps are additional tests, better documentation, GHA-based build, addition to CS deployment and revision of tutorials
+
 # 18/07/2022
 
 ## General
