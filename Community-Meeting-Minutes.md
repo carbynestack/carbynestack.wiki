@@ -14,6 +14,18 @@
 - Implementation of tests progressing (currently ~ 80% coverage)
 - Next steps are additional tests, better documentation, GHA-based build, addition to CS deployment and revision of tutorials
 
+### Tuple Streaming ([@sbckr](https://github.com/sbckr))
+
+- Implementation finalized
+  - 80% test coverage reached
+  - Based on new, tuple-less, spdz base image
+  - Test scenarios documented on issue, works as expected
+- Ready for final review
+
+Next steps
+- update helm chart for deployment [carbynestack/carbynestack](https://github.com/carbynestack/carbynestack)
+- updated tutorial instructions [carbynestack/carbynestack.github.io](https://github.com/carbynestack/carbynestack.github.io)
+
 ## Outlook
 
 - Boston University gift from Bosch has been approved, currently finalizing donation process
