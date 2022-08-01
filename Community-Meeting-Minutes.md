@@ -3,7 +3,7 @@
 ## General
 
 - CSC22
-  - Registrations coming in 15 so far, many known attendees not yet registered
+  - Registrations coming in, 15 registrations so far, many known participants not yet registered
   - 1st program draft to be online soon
   - LinkedIn update with final program planned for early September
 
