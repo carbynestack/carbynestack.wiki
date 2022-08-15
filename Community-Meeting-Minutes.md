@@ -3,7 +3,7 @@
 ## General
 
 - CSC22
-  - 1st program draft published online
+  - 1st program draft published [online](https://carbynestack.io/community/csc/overview/#programme)
   - LinkedIn update with final program planned for early September
 
 ## WIP
