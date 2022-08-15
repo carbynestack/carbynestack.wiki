@@ -1,3 +1,24 @@
+# 15/08/2022
+
+## General
+
+- CSC22
+  - 1st program draft published online
+  - LinkedIn update with final program planned for early September
+
+## WIP
+
+### Tuple Streaming ([@sbckr](https://github.com/sbckr))
+
+- PR merged and release published
+  - [carbynestack/ephemeral 0.1-SNAPSHOT-2804677120-20-efc7f8d](https://github.com/carbynestack/ephemeral/releases/tag/0.1-SNAPSHOT-2804677120-20-efc7f8d)
+  - [carbynestack/carbynestack b94ee0e](https://github.com/carbynestack/carbynestack/commit/b94ee0e30d76e1f2aaec26ab96a779f2734b9a61)
+
+### Deployment Scripts ([@sbckr](https://github.com/sbckr))
+
+- Evaluating tools for implementation
+  - [Terraform](https://www.terraform.io/), [Pulumi](https://www.pulumi.com/) or simple Bash script
+
 # 01/08/2022
 
 ## General
