@@ -1,3 +1,22 @@
+# 6/09/2022
+
+## General
+
+- CSC22
+  - All talks confirmed (see [here](https://carbynestack.io/community/csc/overview/#programme))
+    - To be announced on LinkedIn this week
+  - Currently 33 registrations from 19 (!!) organizations
+  - Please 
+    - Spread the word in your networks
+    - Register if not yet done
+- Collaboration with Boston University will start soon
+  - More information to be provided at CSC22
+- Several open student positions ([internship](https://smrtr.io/bgL2x), [working student](https://smrtr.io/bdDVS), [thesies](https://smrtr.io/bpXs6)) at Bosch
+
+## WIP
+
+- Not much progress due to vacation time
+
 # 15/08/2022
 
 ## General
