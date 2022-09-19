@@ -3,8 +3,6 @@
 ## General
 
 - CSC22
-  - All talks confirmed (see [here](https://carbynestack.io/community/csc/overview/#programme))
-    - To be announced on LinkedIn this week
   - Currently 46 registrations - 22 in person, 24 remotely
   - Please 
     - Spread the word in your networks
