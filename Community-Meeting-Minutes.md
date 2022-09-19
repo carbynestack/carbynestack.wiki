@@ -8,6 +8,11 @@
     - Spread the word in your networks
     - Register if not yet done
 - Several open student positions ([internship](https://smrtr.io/bgL2x), [working student](https://smrtr.io/bdDVS), [thesies](https://smrtr.io/bpXs6)) at Bosch
+  - Assessment ongoing 
+
+## Outlook
+
+- Carbyne Stack will be featured as a lightning talk at the MPC Alliance's upcoming [Data Privacy Summit](https://mpcalliance.brighttalk.live/) on October 5, 2022.
 
 ## WIP
 
