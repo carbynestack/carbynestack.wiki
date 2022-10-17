@@ -1,3 +1,15 @@
+# 17/10/2022
+
+## General
+
+- CSC22
+  - Currently 57 registrations - 26 in person, 31 remotely
+- Carbyne Stack is finalist of the [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/); to be announced officially soon
+
+## WIP
+
+- Implementation of triage process to streaming issue / PR ingest process
+
 # 19/09/2022
 
 ## General
