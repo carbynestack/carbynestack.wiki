@@ -9,7 +9,7 @@
 
 ## WIP
 
-- Implementation of triage process to streaming issue / PR ingest process
+- Implementation of triage process to streaming issue / PR ingest process (see [#44](https://github.com/carbynestack/carbynestack/pull/44))
 
 # 19/09/2022
 
