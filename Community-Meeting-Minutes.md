@@ -8,6 +8,8 @@
   - Results from interactive sessions are prepared for presentation
   - Invitation to discuss joint demonstrator will follow
   - Great feedback (3.6 / 4 overall rating)
+- Carbyne Stack is finalist of the [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/); Officially announced on LinkedIn
+- Carbyne Stack is being featured by PD Dr. Hendrik Ballhausen in his [nfdi InfraTalk](https://www.nfdi.de/termine/) on 07/11/2022 4pm - 5pm
 
 ## WIP
 
