@@ -1,3 +1,23 @@
+# 07/11/2022
+
+## General
+
+- CSC22
+  - CarybeStackCon'22 was a great success with almost 60 participants (20 on site, 40 remote)
+  - Recordings to be published on the website
+  - Results from interactive sessions are prepared for presentation
+  - Invitation to discuss joint demonstrator will follow
+  - Great feedback (3.6 / 4 overall rating)
+
+## WIP
+
+- Common Amphora Client implementation
+
+## General
+
+- Carbyne Stack is finalist of the [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/); Officially announced on LinkedIn
+- CarbyneStack is being featured by PD Dr. Hendrik Ballhausen in his [nfdi InfraTalk](https://www.nfdi.de/termine/)
+
 # 17/10/2022
 
 ## General
