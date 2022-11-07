@@ -11,12 +11,13 @@
 
 ## WIP
 
-- Common Amphora Client implementation
+- WebAssembly based Amphora Client implementation using
+  - Wasm doesn't support complex interfaces and cannot be used out of the box - more info to follow
 
 ## General
 
 - Carbyne Stack is finalist of the [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/); Officially announced on LinkedIn
-- CarbyneStack is being featured by PD Dr. Hendrik Ballhausen in his [nfdi InfraTalk](https://www.nfdi.de/termine/)
+- CarbyneStack is being featured by PD Dr. Hendrik Ballhausen in his [nfdi InfraTalk](https://www.nfdi.de/termine/) on 07/11/2022 4pm - 5pm
 
 # 17/10/2022
 
