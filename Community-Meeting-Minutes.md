@@ -4,6 +4,7 @@
 
 - Carbyne Stack won 3rd prize of the [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/)
 - 1st Workshop regarding cross-company joint demonstrator took place on 18/11/22. F/U workshop planned for 02/12/22.
+- PhD student started working on MPC-related topics at HRI Europe
 
 # 07/11/2022
 
