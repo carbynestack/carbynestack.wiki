@@ -1,3 +1,9 @@
+# 21/11/2022
+
+## General
+
+- Carbyne Stack won 3rd prize of the [Deutscher IT Sicherheitspreis](https://www.deutscher-it-sicherheitspreis.de/)
+
 # 07/11/2022
 
 ## General
