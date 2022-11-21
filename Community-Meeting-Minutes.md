@@ -6,6 +6,10 @@
 - 1st Workshop regarding cross-company joint demonstrator took place on 18/11/22. F/U workshop planned for 02/12/22.
 - PhD student started working on MPC-related topics at HRI Europe
 
+## Issues
+
+- Deployment on some clouds no longer possible to very old version of Kubernetes; will be worked on soon either by HRI or by Bosch.
+
 # 07/11/2022
 
 ## General
