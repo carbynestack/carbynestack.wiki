@@ -1,3 +1,9 @@
+# 05/12/2022
+
+## General
+
+- Introduction of triaging process and CSEP processes
+
 # 21/11/2022
 
 ## General
