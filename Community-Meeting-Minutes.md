@@ -8,7 +8,7 @@
 ## CSEPs
 
 - [End User Authentication (CSEP-0049)](https://github.com/carbynestack/carbynestack/pull/52)
-- IaC for development environment (CSEP-14)
+- IaC for development environment (CSEP-0014)
 
 # 21/11/2022
 
