@@ -10,4 +10,4 @@ Triaging takes place every Monday morning in the maintainer meeting (Bosch-inter
 
 # Improvements
 
-* [Proposal] Exclude all issues / PRs w/ priority tag from becoming stale / rotten
+* [Proposal] Exclude all issues / PRs w/ priority label from becoming stale / rotten
