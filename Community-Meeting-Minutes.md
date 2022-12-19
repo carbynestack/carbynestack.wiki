@@ -15,6 +15,10 @@
   - Testing in 2 party setup done
   - Next steps: build automation, compliant images, SDK / website updates
 - IaC (Sebastian)
+  - CDKTF based VC deployment is split into _Platform Setup_ and _Stack Deployment_ as reflected by the [Getting Started Guides](https://carbynestack.io/getting-started/)
+  - Initial _Platform Setup_ IaC configuration available (not yet shared)
+    - ✔️ Supports up to 255 parties (VCPs)
+    - ❌ Investigating a bug where the ingress gateway is regularly not assigned a public cluster IP
 
 # 05/12/2022
 
