@@ -1,3 +1,9 @@
+# 19/12/2022
+
+## General
+
+- Two new colleagues, Veselin and Adel, joined the Bosch team as developers
+
 # 05/12/2022
 
 ## General
