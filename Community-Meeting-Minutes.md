@@ -4,6 +4,15 @@
 
 - Two new colleagues, Veselin and Adel, joined the Bosch team as developers
 
+## WIP
+
+- Update to latest K8s/Knative/Istio version (Veselin)
+- Klyshko (https://github.com/carbynestack/klyshko/pull/1, Sven)
+  - PR mostly revised, some refactoring ongoing
+  - Testing in 2 party setup done
+  - Next steps: build automation, compliant images, SDK / website updates
+- IaC (Sebastian)
+
 # 05/12/2022
 
 ## General
