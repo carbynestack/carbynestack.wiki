@@ -7,6 +7,7 @@
 ## WIP
 
 - Update to latest K8s/Knative/Istio version (Veselin)
+  - Update Ephemeral to latest Operator SDK version
 - Klyshko (https://github.com/carbynestack/klyshko/pull/1, Sven)
   - PR mostly revised, some refactoring ongoing
   - Testing in 2 party setup done
