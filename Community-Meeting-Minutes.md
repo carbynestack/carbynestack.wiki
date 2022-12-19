@@ -8,7 +8,7 @@
 
 - Update to latest K8s/Knative/Istio version (Veselin)
   - Update Ephemeral to latest Operator SDK version
-  - Final touches. Going throw the deployment process, updating Getting Started guide.
+  - Final touches: Going through the deployment process, updating Getting Started guide.
   - Organizing all the changes in PRs to the respected repos.
 - Klyshko (https://github.com/carbynestack/klyshko/pull/1, Sven)
   - PR mostly revised, some refactoring ongoing
