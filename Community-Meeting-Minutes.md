@@ -4,7 +4,10 @@
 
 ## WIP
 
-- Klyshko (https://github.com/carbynestack/klyshko/pull/1, Sven)
+- End-user authentication (R: Veselin)
+  - Respective [CSEP-0049](https://github.com/carbynestack/carbynestack/blob/master/enhancements/0049-end-user-authentication.md) has been published ✔️
+  - Implementation started ❌
+- Klyshko (https://github.com/carbynestack/klyshko/pull/1, R: Sven)
   - Build automation done ✔️ 
   - Helm chart available and tested ✔️ 
   - Integration and testing with SDK done ✔️ 
