@@ -1,3 +1,16 @@
+# 06/02/2023
+
+## General
+
+## WIP
+
+- Klyshko (https://github.com/carbynestack/klyshko/pull/1, Sven)
+  - Build automation done ✔️ 
+  - Helm chart available and tested ✔️ 
+  - Integration and testing with SDK done ✔️ 
+  - Open tasks: compliance, website update ❌
+- Federated Learning based on Flower framework w/ CS-based secure aggregation PoC is in the making
+
 # 19/12/2022
 
 ## General
