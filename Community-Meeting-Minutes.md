@@ -13,6 +13,7 @@
   - Integration and testing with SDK done ✔️ 
   - Open tasks: compliance, website update ❌
 - Federated Learning based on Flower framework w/ CS-based secure aggregation PoC is in the making
+- Upgrading vulnerable dependencies as classified by Snyk in java based services & modules (R: Sebastian)
 
 # 19/12/2022
 
