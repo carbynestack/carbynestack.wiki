@@ -1,3 +1,11 @@
+# 20/02/2023
+
+## General
+
+- CarbyneStackCon'22 recordings finally published on the [CSC22 ](https://carbynestack.io/community/events/csc22/) event page
+
+## WIP
+
 # 06/02/2023
 
 ## General
