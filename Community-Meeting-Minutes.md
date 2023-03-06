@@ -17,6 +17,14 @@
   - Open tasks: compliance, website update ✔️
   - Final review and merge into master ❌
 
+- Migration services to use gRPC instead of REST (R: Adel) ❌
+  - 1st PoC is ready for Castor Upload
+  - Will be "rolled out" to all Castor functionality and other services
+  - Castor/Amphora clients will be consolidated
+
+- Upgraded vulnerable dependencies as classified by Snyk in Java-based services & modules (R: Sebastian) ✔️
+  - Supports now also later versions of Java (above v8)
+
 # 20/02/2023
 
 ## General
