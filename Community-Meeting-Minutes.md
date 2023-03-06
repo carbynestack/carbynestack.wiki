@@ -15,7 +15,7 @@
   - Helm chart available and tested ✔️ 
   - Integration and testing with SDK done ✔️ 
   - Open tasks: compliance, website update ✔️
-  - Final review and submission ❌
+  - Final review and merge into master ❌
 
 # 20/02/2023
 
