@@ -3,6 +3,9 @@
 ## General
 
 - Submission of Nettle to Flower Summit 2023 and Bosch AI Days 2023
+- New student team members at Bosch
+  - Julian Grewe will work on scalability/load testing of Carbyne Stack.
+  - Enrico Sorbera will work with Vincent Rieder on Silent MPC.
 
 ## WIP
 
