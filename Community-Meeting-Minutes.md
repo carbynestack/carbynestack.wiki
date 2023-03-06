@@ -1,3 +1,17 @@
+# 06/03/2023
+
+## General
+
+- Submission of Nettle to Flower Summit 2023 and Bosch AI Days 2023
+
+## WIP
+
+- Klyshko (https://github.com/carbynestack/carbynestack/issues/58, https://github.com/carbynestack/klyshko/pull/1, R: Sven)
+  - Build automation done ✔️ 
+  - Helm chart available and tested ✔️ 
+  - Integration and testing with SDK done ✔️ 
+  - Open tasks: compliance, website update ✔️
+
 # 20/02/2023
 
 ## General
