@@ -2,6 +2,7 @@
 
 ## General
 
+- Submission of Carbyne Stack to Stuttgarter Innovationspreis 2023
 - Submission of Nettle to Flower Summit 2023 and Bosch AI Days 2023
 - New student team members at Bosch
   - Julian Grewe will work on scalability/load testing of Carbyne Stack.
@@ -14,6 +15,7 @@
   - Helm chart available and tested ✔️ 
   - Integration and testing with SDK done ✔️ 
   - Open tasks: compliance, website update ✔️
+  - Final review and submission ❌
 
 # 20/02/2023
 
