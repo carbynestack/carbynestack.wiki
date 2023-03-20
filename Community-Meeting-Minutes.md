@@ -1,3 +1,10 @@
+# 20/03/2023
+
+## General
+
+- Klyshko has been released ([LinkIn Post](https://www.linkedin.com/posts/sventrieflinger_carbynestack-microservices-carbynestack-activity-7043545878984290304-l5NA?utm_source=share&utm_medium=member_desktop)) and is now available as part of the SDK
+  - Will be extended by secure CRGs (MP-SPDZ, CC-based, Silent MPC) throughout the year
+
 # 06/03/2023
 
 ## General
