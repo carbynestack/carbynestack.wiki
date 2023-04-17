@@ -17,7 +17,7 @@
 
 - Klyshko
   - Bugfixes
-    - [klyshko#60](https://github.com/carbynestack/klyshko/issues/60) - Scheduler fails generating new TupleGenerationJobs
+    - ✔️ [klyshko#60](https://github.com/carbynestack/klyshko/issues/60) - Scheduler fails generating new TupleGenerationJobs
 
 # 03/04/2023
 
