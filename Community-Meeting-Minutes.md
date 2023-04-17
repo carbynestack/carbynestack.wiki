@@ -5,6 +5,16 @@
 - Nettle to be presented at Flower Summit end of May in Cambridge (https://flower.dev/conf/flower-summit-2023/)
 - Secrecy (MPC-based DBMS from Boston University to be integrated with CS) will be open sourced soon
 
+## WIP
+
+- Amphora
+  - Add implementation to use Output Delivery Protocol from Damgård et al. for tuple provisioning
+  <br/>(see [amphora#45](https://github.com/carbynestack/amphora/issues/45) reported by [iko4](https://github.com/iko4))
+    - ✔️ Implementation finished and ready for review [amphora#46](https://github.com/carbynestack/amphora/pull/46)
+      - Costs for sharing secrets increased from 1 input mask per secret (word) to 3 input masks and 2 multiplication triples
+    - ❌ Update CLI to use latest Amphora Client version
+    - ❌ Update [carbynestack/carbynestack](https://github.com/carbynestack/carbynestack) Amphora service helmfile
+
 # 03/04/2023
 
 ## General
