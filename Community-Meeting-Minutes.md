@@ -1,3 +1,10 @@
+# 17/04/2023
+
+## General
+
+- Nettle to be presented at Flower Summit end of May in Cambridge (https://flower.dev/conf/flower-summit-2023/)
+- Secrecy (MPC-based DBMS from Boston University to be integrated with CS) will be open sourced soon
+
 # 03/04/2023
 
 ## General
