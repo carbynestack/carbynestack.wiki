@@ -1,3 +1,19 @@
+# 15/05/2023
+
+## General
+
+- Jonas Eppard is new student team member at Bosch working on combining TEEs with MPC (details to be pusblished in the coming weeks) for his bachelor thesis
+
+## WIP
+
+- Couple of things to land in master in the coming weeks
+  - Nettle PoC (Flower-based FL w/ secure aggregation based on CS) (R: Sven)
+  - Iac for local kind-based deployment of Carbyne Stack (whole stack including kind clusters) (R: Alessandro)
+  - _Caliper_ LTaC based on Gatling with first set of tests (R: Julian)
+- Also in the pipeline
+  - _Thymus_ PoC for authentication based on Ory Kratos, Hydra, and Istio
+
+
 # 17/04/2023
 
 ## General
