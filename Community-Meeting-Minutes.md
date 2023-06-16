@@ -1,3 +1,24 @@
+# 19/06/2023
+
+## WIP
+
+- Ephemeral [#31](https://github.com/carbynestack/ephemeral/issues/31): computations forcibly terminated with `DeadlineExeeded`
+  - ✔️ Updates and Improvements:
+    - The state machine now distinguishes between initialization and computation phases, with two separate timeouts that can be configured
+    - The computation is no longer interrupted after 60s, but instead terminates after a user-defined timeout, defined either
+      - Globally via the discovery service configuration
+      - Locally, but Discovery requires local configuration
+    - Local computations are now terminated on external events, e.g.
+      - Global computation timeout published by discovery service (shared game state).
+      - Game errors at other parties propagated through the discovery service.
+    - Knative activation timeout is now configurable per ephemeral instance 
+      - Previously set to default (300s).
+    - The CS Getting started guide describes how to configure the maximum activation time allowed for Knative 
+      - Previously set to default (600s)
+    - Fixed TupleStreamer panic on broken pipe due to bad log formatting.
+  - ❗ Final tests pending
+  - ❗ PR to be available soon
+
 # 15/05/2023
 
 ## General
