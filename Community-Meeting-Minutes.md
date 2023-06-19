@@ -33,7 +33,7 @@
   - MP-SPDZ secure CRG
     - Will be based on CowGear or LowGear
 
-- 1st versions of Caliper and IaC currently under review
+- 1st versions of Caliper and IaC (kind/Azure) currently under review
 
 # 15/05/2023
 
