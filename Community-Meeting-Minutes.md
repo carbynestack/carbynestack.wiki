@@ -16,8 +16,11 @@
     - The CS Getting started guide describes how to configure the maximum activation time allowed for Knative 
       - Previously set to default (600s)
     - Fixed TupleStreamer panic on broken pipe due to bad log formatting.
-  - ❗ Final tests pending
-  - ❗ PR to be available soon
+  - ✔️ Test with computation time of 29min 55s successful (total execution time including setup and compilation ~32min 50s) \
+      2 Parties,700000 input values each, computing modulo on the sum of the individual values \
+      Test performed on a local, 2 Kind cluster setting \
+      Time = 1773.06 seconds, Data sent = 324.802 MB in ~7000085 rounds (party 0), Global data sent = 649.604 MB (all parties)
+  -  ❗ PR to be available soon
 
 # 15/05/2023
 
