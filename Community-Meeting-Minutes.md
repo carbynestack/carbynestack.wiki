@@ -1,5 +1,9 @@
 # 19/06/2023
 
+## General
+
+- Nettle has been released as PoC / WIP (see https://github.com/carbynestack/nettle)
+
 ## WIP
 
 - Ephemeral [#31](https://github.com/carbynestack/ephemeral/issues/31): computations forcibly terminated with `DeadlineExeeded`
@@ -28,6 +32,8 @@
     - All endpoints will be made available via KII environment variables
   - MP-SPDZ secure CRG
     - Will be based on CowGear or LowGear
+
+- 1st versions of Caliper and IaC currently under review
 
 # 15/05/2023
 
