@@ -26,7 +26,7 @@
       Time = 1773.06 seconds, Data sent = 324.802 MB in ~7000085 rounds (party 0), Global data sent = 649.604 MB (all parties)
   -  ❗ PR to be available soon
 
-- Klyshko Secure Offline Phase
+- Klyshko Secure Offline Phase [#65](https://github.com/carbynestack/klyshko/pull/65):
   - Networking
     - CRG network endpoints to be exposed as Service with LB type (see https://github.com/carbynestack/klyshko/pull/65)
     - All endpoints will be made available via KII environment variables
