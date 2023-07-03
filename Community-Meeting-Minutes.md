@@ -1,4 +1,4 @@
-# 19/06/2023
+# 03/07/2023 + 19/06/2023
 
 ## General
 
@@ -31,9 +31,11 @@
     - CRG network endpoints to be exposed as Service with LB type (see https://github.com/carbynestack/klyshko/pull/65)
     - All endpoints will be made available via KII environment variables
   - MP-SPDZ secure CRG
-    - Will be based on CowGear or LowGear
+    - Cowgear-based CRG has been implemented
 
-- 1st versions of Caliper and IaC (kind/Azure) currently under review
+- 1st versions of Caliper has been open sourced
+
+- IaC (kind/Azure) currently under review / OSS release process
 
 # 15/05/2023
 
