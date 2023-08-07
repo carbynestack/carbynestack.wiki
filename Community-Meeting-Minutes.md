@@ -8,7 +8,7 @@
     - Citation instructions: [Ahoy, my Carbyne Stack DOI!](https://blog.carbynestack.io/ahoy-my-carbyne-stack-doi-1d5726c86edc) [Carbynestack#75](https://github.com/carbynestack/carbynestack/issues/75)
     - more to follow: [Get yourself seated for the ‘Awesome Cloud Native MPC’ Series](https://blog.carbynestack.io/get-yourself-seated-for-the-awesome-cloud-native-mpc-series-52f7e21dbc82)
 - Release Process implemented (https://github.com/carbynestack/carbynestack/issues/65)
-  - from long, _randomish_ tags for semantic versioning <br>
+  - from long, _randomish_ tags to Semantic Versioning <br>
     0.1-SNAPSHOT-4741225899-24-4a99be8 -> v0.1.0
 
 ## WIP
