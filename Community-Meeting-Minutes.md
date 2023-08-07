@@ -2,6 +2,57 @@
 
 ## General
 
+- Carbyne Stack blog is coming alive
+  - First blog posts have been published (see [https://blog.carbynestack.io/](https://blog.carbynestack.io/))
+    - Spotlight on Carbyne Stack: [Fantastic Three — The Rise of Open MPC](https://blog.carbynestack.io/what-is-carbyne-stack-6648a6537f67)
+    - Citation instructions: [Ahoy, my Carbyne Stack DOI!](https://blog.carbynestack.io/ahoy-my-carbyne-stack-doi-1d5726c86edc) [Carbynestack#75](https://github.com/carbynestack/carbynestack/issues/75)
+    - more to follow: [Get yourself seated for the ‘Awesome Cloud Native MPC’ Series](https://blog.carbynestack.io/get-yourself-seated-for-the-awesome-cloud-native-mpc-series-52f7e21dbc82)
+- Release Process implemented (https://github.com/carbynestack/carbynestack/issues/65)
+  - from long, _randomish_ tags for semantic versioning <br>
+    0.1-SNAPSHOT-4741225899-24-4a99be8 -> v0.1.0
+
+## WIP
+
+- Ephemeral [#31](https://github.com/carbynestack/ephemeral/issues/31): computations forcibly terminated with `DeadlineExeeded`
+  - Implementation (Reviewed and Merged) ✔️ 
+    - Services ✔️  ([service-v0.1.13](https://github.com/carbynestack/ephemeral/releases/tag/service-v0.1.13))
+    - Chart ✔️  ([chart-v0.1.3](https://github.com/carbynestack/ephemeral/releases/tag/chart-v0.1.3))
+    - Website ✔️ 
+  - ToDo:
+    - Update SDK
+      - Manual deployment
+      - IaC
+
+- Amphora [#45](https://github.com/carbynestack/amphora/issues/45): Use Damgård et al.'s Input Supply Protocol ✔️ 
+  - Update implementation
+    - Service ✔️ ([service-v0.1.1](https://github.com/carbynestack/amphora/releases/tag/service-v0.1.1))
+    - Chart ✔️ ([chart-v0.1.1](https://github.com/carbynestack/amphora/releases/tag/chart-v0.1.1))
+    - Java Client ✔️ ([java-client-v0.1.1](https://github.com/carbynestack/amphora/releases/tag/java-client-v0.1.1))
+  - CLI ✔️ ([cli-v0.4.0](https://github.com/carbynestack/cli/releases/tag/cli-v0.4.0))
+  - SDK ✔️ 
+    - Manual deployment ✔️ ([sdk-v0.2.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.2.0))
+    - [IaC ❌]
+
+- Amphora Secure Offline Phase [#65](https://github.com/carbynestack/klyshko/pull/65):
+  - Networking
+    - CRG network endpoints to be exposed as Service with LB type (see https://github.com/carbynestack/klyshko/pull/65)
+    - All endpoints will be made available via KII environment variables
+  - MP-SPDZ secure CRG
+    - Cowgear-based CRG has been implemented
+
+- Klyshko
+  - Klyshko secure CRG implementation ✔️
+  - Support for generator pod customization (see https://github.com/carbynestack/klyshko/issues/73)
+    - Implementation ✔️
+    - ToDo:
+      - Update SDK
+        - Manual deployment ❌ - pending [carbynestack#74](https://github.com/carbynestack/carbynestack/pull/74))
+        - IaC ❌
+
+# 03/07/2023 + 19/06/2023
+
+## General
+
 - Nettle has been released as PoC / WIP (see https://github.com/carbynestack/nettle)
 
 ## WIP
