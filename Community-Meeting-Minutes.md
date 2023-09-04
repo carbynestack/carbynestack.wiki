@@ -42,7 +42,7 @@
   - Klyshko secure CRG implementation ✔️
   - Support for generator pod customization (see https://github.com/carbynestack/klyshko/issues/95)
     - Implementation ✔️
-    - Examples: [Generator](https://github.com/carbynestack/klyshko/blob/master/klyshko-operator/config/samples/klyshko_v1alpha1_tuplegenerator.yaml), Scheduler (https://github.com/carbynestack/klyshko/blob/master/klyshko-operator/config/samples/klyshko_v1alpha1_tuplegenerationscheduler.yaml)
+    - Examples: [Generator](https://github.com/carbynestack/klyshko/blob/master/klyshko-operator/config/samples/klyshko_v1alpha1_tuplegenerator.yaml), [Scheduler](https://github.com/carbynestack/klyshko/blob/master/klyshko-operator/config/samples/klyshko_v1alpha1_tuplegenerationscheduler.yaml)
     - ToDo:
       - Update SDK
         - Manual deployment ✔️ 
