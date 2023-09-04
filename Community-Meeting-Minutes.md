@@ -33,6 +33,11 @@
   - SDK ✔️ 
     - Manual deployment ✔️ ([sdk-v0.2.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.2.0))
     - IaC ✔️ ([sdk-v0.4.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.4.0))
+- SDK
+  - Separate redis deployment from Castor and enable persistence for MinIO and Redis ✔️ ([sdk-v0.3.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.3.0))
+  - Infrastructure as Code (IaC)
+    - Local Kind Deployment ✔️ ([sdk-v0.4.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.4.0))
+    - Azure Deployment ❌
 - Klyshko
   - Klyshko secure CRG implementation ✔️
   - Support for generator pod customization (see https://github.com/carbynestack/klyshko/issues/95)
@@ -42,11 +47,6 @@
       - Update SDK
         - Manual deployment ✔️ 
         - IaC ❌ - pending [carbynestack#74](https://github.com/carbynestack/carbynestack/pull/74))
-- SDK
-  - Separate redis deployment from Castor and enable persistence for MinIO and Redis ✔️ ([sdk-v0.3.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.3.0))
-  - Infrastructure as Code (IaC)
-    - Local Kind Deployment ✔️ ([sdk-v0.4.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.4.0))
-    - Azure Deployment ❌
 - Authorization (see https://github.com/carbynestack/carbynestack/issues/68)
   - Work on CSEP has started
 
