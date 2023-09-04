@@ -33,15 +33,17 @@
     - [IaC ❌]
 - Klyshko
   - Klyshko secure CRG implementation ✔️
-  - Support for generator pod customization (see https://github.com/carbynestack/klyshko/issues/73)
+  - Support for generator pod customization (see https://github.com/carbynestack/klyshko/issues/95)
     - Implementation ✔️
     - ToDo:
       - Update SDK
-        - Manual deployment ❌ - pending [carbynestack#74](https://github.com/carbynestack/carbynestack/pull/74))
-        - IaC ❌
+        - Manual deployment ✔️ 
+        - IaC ❌ - pending [carbynestack#74](https://github.com/carbynestack/carbynestack/pull/74))
 - Infrastructure as Code (IaC)
   - Local Kind Deployment ✔️
   - Azure Deployment ❌
+- Authorization (see https://github.com/carbynestack/carbynestack/issues/68)
+  - Work on CSEP has started
 
 # 03/07/2023 + 19/06/2023
 
