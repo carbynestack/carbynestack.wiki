@@ -11,7 +11,7 @@
   - from long, _randomish_ tags to Semantic Versioning <br>
     0.1-SNAPSHOT-4741225899-24-4a99be8 -> v0.1.0
 - Carbyne Stack to be presented at
-  - CC Mini Summit at OSSEU on Sept, 18
+  - CC Mini Summit at LF OSSEU on Sept, 18
   - Bosch Privacy Engineering Summit '23 (internal)
 
 ## WIP
