@@ -39,6 +39,9 @@
       - Update SDK
         - Manual deployment ❌ - pending [carbynestack#74](https://github.com/carbynestack/carbynestack/pull/74))
         - IaC ❌
+- Infrastructure as Code (IaC)
+  - Local Kind Deployment ✔️
+  - Azure Deployment ❌
 
 # 03/07/2023 + 19/06/2023
 
