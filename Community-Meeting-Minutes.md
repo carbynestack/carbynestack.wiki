@@ -16,15 +16,14 @@
 
 ## WIP
 
-- Ephemeral [#31](https://github.com/carbynestack/ephemeral/issues/31): computations forcibly terminated with `DeadlineExeeded`
+- Ephemeral [#31](https://github.com/carbynestack/ephemeral/issues/31): computations forcibly terminated with `DeadlineExeeded` ✔️
   - Implementation (Reviewed and Merged) ✔️ 
     - Services ✔️  ([service-v0.1.13](https://github.com/carbynestack/ephemeral/releases/tag/service-v0.1.13))
     - Chart ✔️  ([chart-v0.1.3](https://github.com/carbynestack/ephemeral/releases/tag/chart-v0.1.3))
     - Website ✔️ 
-  - ToDo:
-    - Update SDK
-      - Manual deployment
-      - IaC
+    - Update SDK ✔️ 
+      - Manual deployment ✔️ ([sdk-v0.3.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.3.0))
+      - IaC ✔️ ([sdk-v0.4.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.4.0))
 - Amphora [#45](https://github.com/carbynestack/amphora/issues/45): Use Damgård et al.'s Input Supply Protocol ✔️ 
   - Update implementation
     - Service ✔️ ([service-v0.1.1](https://github.com/carbynestack/amphora/releases/tag/service-v0.1.1))
@@ -33,7 +32,7 @@
   - CLI ✔️ ([cli-v0.4.0](https://github.com/carbynestack/cli/releases/tag/cli-v0.4.0))
   - SDK ✔️ 
     - Manual deployment ✔️ ([sdk-v0.2.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.2.0))
-    - [IaC ❌]
+    - IaC ✔️ ([sdk-v0.4.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.4.0))
 - Klyshko
   - Klyshko secure CRG implementation ✔️
   - Support for generator pod customization (see https://github.com/carbynestack/klyshko/issues/95)
@@ -43,9 +42,11 @@
       - Update SDK
         - Manual deployment ✔️ 
         - IaC ❌ - pending [carbynestack#74](https://github.com/carbynestack/carbynestack/pull/74))
-- Infrastructure as Code (IaC)
-  - Local Kind Deployment ✔️
-  - Azure Deployment ❌
+- SDK
+  - Separate redis deployment from Castor and enable persistence for MinIO and Redis ✔️ ([sdk-v0.3.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.3.0))
+  - Infrastructure as Code (IaC)
+    - Local Kind Deployment ✔️ ([sdk-v0.4.0](https://github.com/carbynestack/carbynestack/releases/tag/sdk-v0.4.0))
+    - Azure Deployment ❌
 - Authorization (see https://github.com/carbynestack/carbynestack/issues/68)
   - Work on CSEP has started
 
