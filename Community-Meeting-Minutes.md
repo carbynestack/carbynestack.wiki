@@ -2,7 +2,7 @@
 
 ## General 
 
-- Carbyne Stack blog is coming alive
+- Carbyne Stack blog is live
   - First blog posts have been published (see [https://blog.carbynestack.io/](https://blog.carbynestack.io/))
     - Spotlight on Carbyne Stack: [Fantastic Three — The Rise of Open MPC](https://blog.carbynestack.io/what-is-carbyne-stack-6648a6537f67)
     - Citation instructions: [Ahoy, my Carbyne Stack DOI!](https://blog.carbynestack.io/ahoy-my-carbyne-stack-doi-1d5726c86edc) [Carbynestack#75](https://github.com/carbynestack/carbynestack/issues/75)
@@ -10,6 +10,9 @@
 - Release Process implemented (https://github.com/carbynestack/carbynestack/issues/65)
   - from long, _randomish_ tags to Semantic Versioning <br>
     0.1-SNAPSHOT-4741225899-24-4a99be8 -> v0.1.0
+- Carbyne Stack to be presented at
+  - CC Mini Summit at OSSEU on Sept, 18
+  - Bosch Privacy Engineering Summit '23 (internal)
 
 ## WIP
 
