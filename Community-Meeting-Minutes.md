@@ -1,6 +1,6 @@
 # 07/08/2023 + 04/09/2023
 
-## General
+## General 
 
 - Carbyne Stack blog is coming alive
   - First blog posts have been published (see [https://blog.carbynestack.io/](https://blog.carbynestack.io/))
