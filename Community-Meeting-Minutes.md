@@ -1,3 +1,17 @@
+# 06/11/2023
+
+## General 
+
+- SAP has joined the Carbyne Stack initiative as a user and contributor. \
+  The first topics planned for contributions are:
+  - adding support for the deployment of Carbyne Stack on AWS 
+  - the secure and convenient interaction with Carbyne Stack Services via a browser.
+- CarbyneStackCon'23 - the second edition of our annual community gathering - will take place on November 30 in Renningen, Germany.
+  ![](https://carbynestack.io/images/events/csc/23/csc23-logo.png) \
+  Do not miss your chance to register **[here](https://register.event-xp.com/)**.
+  > ❗ **Important** \
+  > Please use the eventcode **CSC23** to register on the EventXP platform. On the desktop version of the EventXP website, you must enter it in the the upper right corner of the UI. For the iOS mobile version, you will find a button at the very top. For Android use the hamburger menu button (≡).
+
 # 07/08/2023 + 04/09/2023
 
 ## General 
